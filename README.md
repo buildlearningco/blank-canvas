@@ -48,5 +48,5 @@ Each grey box with a dashed outline (`class="placeholder"`) is waiting for a pho
 
 ## Design
 
-- Colours: cream `#F4F0E7`, ink `#16181D`, grey `#4A4F59`, navy `#1C2950`, orange `#EE5A24`
+- Colours: white `#FFFFFF` (background), cream `#F4F0E7` (text on dark), ink `#16181D`, grey `#4A4F59`, navy `#1C2950`, orange `#EE5A24`
 - Fonts: Newsreader (headings), Atkinson Hyperlegible Next (body), IBM Plex Mono (labels)

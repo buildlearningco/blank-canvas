@@ -3,10 +3,10 @@
 // are waiting for a photo, chart or the video. Images live in public/images/.
 export function AerythmSite() {
   return (
-<div style={{ background: "#F4F0E7", color: "#16181D", fontFamily: "'Atkinson Hyperlegible Next', system-ui, sans-serif", fontSize: "17px", lineHeight: "1.55", minWidth: "0" }}>
+<div style={{ background: "#FFFFFF", color: "#16181D", fontFamily: "'Atkinson Hyperlegible Next', system-ui, sans-serif", fontSize: "17px", lineHeight: "1.55", minWidth: "0" }}>
 
 {/* NAV */}
-<header style={{ borderBottom: "1px solid #D9D2C3", background: "#F4F0E7" }}>
+<header style={{ borderBottom: "1px solid #D9D2C3", background: "#FFFFFF" }}>
 <nav style={{ maxWidth: "1200px", margin: "0 auto", padding: "18px 32px", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "16px 32px" }} aria-label="Main">
 <a href="#top" style={{ display: "flex", alignItems: "center", gap: "10px", textDecoration: "none", color: "#16181D", marginRight: "auto" }}>
 <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#1C2950" /><path d="M8 17c2-6 4-6 6 0s4 6 6 0" fill="none" stroke="#F4F0E7" strokeWidth="2" strokeLinecap="round" /></svg>
@@ -60,7 +60,7 @@ export function AerythmSite() {
 <div className="mono" style={{ fontSize: "13px", color: "#EE5A24", letterSpacing: "0.08em" }}>01 · THE PROBLEM</div>
 <h2 className="serif" style={{ fontSize: "52px", lineHeight: "1.08", margin: "14px 0 0", maxWidth: "820px" }}>Between check-ups, nobody knows how the inhalers were really used.</h2>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "24px", marginTop: "48px" }}>
-<div style={{ background: "#FFFFFF", borderRadius: "16px", padding: "32px" }}>
+<div style={{ background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "16px", padding: "32px" }}>
 <div style={{ fontSize: "15px", color: "#4A4F59" }}>Daily preventer doses taken</div>
 <div style={{ display: "flex", gap: "32px", marginTop: "18px", alignItems: "flex-end" }}>
 <div><div className="serif" style={{ fontSize: "64px", lineHeight: "1", color: "#16181D" }}>97%</div><div style={{ fontSize: "14px", color: "#4A4F59", marginTop: "6px" }}>what people said</div></div>
@@ -68,12 +68,12 @@ export function AerythmSite() {
 </div>
 <div className="mono" style={{ fontSize: "12px", color: "#6A6F78", marginTop: "22px" }}>100 US adults with uncontrolled asthma · J Asthma, 2022</div>
 </div>
-<div style={{ background: "#FFFFFF", borderRadius: "16px", padding: "32px" }}>
+<div style={{ background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "16px", padding: "32px" }}>
 <div className="serif" style={{ fontSize: "64px", lineHeight: "1", color: "#1C2950" }}>23%</div>
 <p style={{ margin: "14px 0 0" }}>of adults with asthma at Singapore polyclinics collected their preventer fully and on time.</p>
 <div className="mono" style={{ fontSize: "12px", color: "#6A6F78", marginTop: "22px" }}>Koh et al., Front Pharmacol, 2025</div>
 </div>
-<div style={{ background: "#FFFFFF", borderRadius: "16px", padding: "32px" }}>
+<div style={{ background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "16px", padding: "32px" }}>
 <div style={{ fontSize: "15px", color: "#4A4F59" }}>Two inhalers, two jobs</div>
 <p style={{ margin: "14px 0 0" }}><strong>Preventer:</strong> taken every day, even when you feel fine.</p>
 <p style={{ margin: "10px 0 0" }}><strong>Reliever:</strong> quick relief when symptoms hit.</p>
@@ -184,7 +184,7 @@ export function AerythmSite() {
 <h2 className="serif" style={{ fontSize: "52px", lineHeight: "1.08", margin: "16px 0 0", maxWidth: "820px" }}>The Aerythm Cap: nothing to remember.</h2>
 <p style={{ fontSize: "20px", color: "#4A4F59", margin: "18px 0 0", maxWidth: "720px" }}>The sticker works today, but you still have to remember to tap. The cap sits on the canister and records each press by itself.</p>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "40px", marginTop: "48px", alignItems: "stretch" }}>
-<div style={{ flex: "1 1 520px", minWidth: "0", background: "#FFFFFF", borderRadius: "20px", padding: "32px", display: "flex", gap: "20px", alignItems: "flex-end", justifyContent: "center" }}>
+<div style={{ flex: "1 1 520px", minWidth: "0", background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "20px", padding: "32px", display: "flex", gap: "20px", alignItems: "flex-end", justifyContent: "center" }}>
 <img src="/images/cad-assembled.png" alt="Computer design of the Aerythm Cap fitted on an inhaler" style={{ width: "48%", height: "auto", display: "block" }} />
 <img src="/images/cad-exploded.png" alt="Exploded computer design of the cap: lid, board, battery and sensor, cap body, magnet post" style={{ width: "30%", height: "auto", display: "block" }} />
 </div>
@@ -237,7 +237,7 @@ export function AerythmSite() {
 </div>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "24px", marginTop: "40px" }}>
 <div className="placeholder" style={{ flex: "1 1 480px", minWidth: "0", height: "320px", background: "#E9E2D3", borderRadius: "16px", display: "flex", alignItems: "center", justifyContent: "center", color: "#5A5F68", fontSize: "15px" }}>[Survey results chart]</div>
-<blockquote style={{ flex: "1 1 360px", minWidth: "0", margin: "0", background: "#FFFFFF", borderRadius: "16px", padding: "32px", boxSizing: "border-box" }}>
+<blockquote style={{ flex: "1 1 360px", minWidth: "0", margin: "0", background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "16px", padding: "32px", boxSizing: "border-box" }}>
 <p className="serif" style={{ fontSize: "28px", lineHeight: "1.3", margin: "0" }}>“[A quote from a pilot user or the teen we interviewed, used with permission.]”</p>
 <footer style={{ fontSize: "15px", color: "#4A4F59", marginTop: "16px" }}>[Name or role, with permission]</footer>
 </blockquote>
@@ -246,7 +246,7 @@ export function AerythmSite() {
 </section>
 
 {/* IMPACT */}
-<section id="impact" style={{ background: "#E9E2D3", marginTop: "56px" }}>
+<section id="impact" style={{ background: "#FFFFFF", marginTop: "56px" }}>
 <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 32px" }}>
 <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "center" }}>
 <div className="mono" style={{ fontSize: "13px", color: "#B5400F", letterSpacing: "0.08em" }}>06 · INTENDED IMPACT</div>
@@ -259,10 +259,10 @@ export function AerythmSite() {
 <div><div className="serif" style={{ fontSize: "52px", lineHeight: "1" }}>Next: China</div><div style={{ fontSize: "15px", color: "#33363D", marginTop: "8px" }}>About 300 million people worldwide have asthma (GINA 2025)</div></div>
 </div>
 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "16px", marginTop: "48px" }}>
-<div style={{ background: "#F4F0E7", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>TEEN</div><div style={{ marginTop: "6px" }}>Free app: logs, reminders, sharing</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>Free</div></div>
-<div style={{ background: "#F4F0E7", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>FAMILY</div><div style={{ marginTop: "6px" }}>Aerythm Cap (target price)</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>SGD 40</div></div>
-<div style={{ background: "#F4F0E7", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>FAMILY</div><div style={{ marginTop: "6px" }}>Family plan for several children</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>[x]/mo</div></div>
-<div style={{ background: "#F4F0E7", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>CLINIC · SCHOOL</div><div style={{ marginTop: "6px" }}>Licence for clinics and schools</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>[x]/yr</div></div>
+<div style={{ background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>TEEN</div><div style={{ marginTop: "6px" }}>Free app: logs, reminders, sharing</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>Free</div></div>
+<div style={{ background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>FAMILY</div><div style={{ marginTop: "6px" }}>Aerythm Cap (target price)</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>SGD 40</div></div>
+<div style={{ background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>FAMILY</div><div style={{ marginTop: "6px" }}>Family plan for several children</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>[x]/mo</div></div>
+<div style={{ background: "#FFFFFF", border: "1px solid #D9D2C3", borderRadius: "14px", padding: "22px" }}><div className="mono" style={{ fontSize: "12px", color: "#5A5F68" }}>CLINIC · SCHOOL</div><div style={{ marginTop: "6px" }}>Licence for clinics and schools</div><div className="serif" style={{ fontSize: "30px", marginTop: "10px" }}>[x]/yr</div></div>
 </div>
 <p style={{ margin: "20px 0 0", color: "#33363D" }}>Teens use it, parents pay. First: teens 13–18 who use an inhaler daily, then parents of younger children.</p>
 </div>

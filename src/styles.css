@@ -159,9 +159,9 @@
 
 
 /* ---- Aerythm site styles ---- */
-/* Aerythm website styles. Colours: cream #F4F0E7, ink #16181D, grey #4A4F59, navy #1C2950, orange #EE5A24 */
+/* Aerythm website styles. Colours: white #FFFFFF (background), cream #F4F0E7 (text on dark), ink #16181D, grey #4A4F59, navy #1C2950, orange #EE5A24 */
 html{scroll-behavior:smooth}
-body{margin:0;background:#F4F0E7}
+body{margin:0;background:#FFFFFF}
 a{color:#1C2950}
 a:hover{color:#EE5A24}
 
