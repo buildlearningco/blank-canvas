@@ -1,24 +1,52 @@
-# Blank Canvas
+# Aerythm website
 
-create a blank page
+The public website for **Aerythm**, our Conrad Challenge 2026–27 entry (Health & Nutrition).
+Conrad asks for a website that describes the team, the innovation and its intended impact to the general public.
 
-This project was built with [Lovable](https://lovable.dev).
+It's a [Lovable](https://lovable.dev/projects/bb54aad9-ff32-4187-b934-819e92af8b8e) project, synced both ways with this repo.
 
-## Build with Lovable
+## Where things are
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/bb54aad9-ff32-4187-b934-819e92af8b8e).
+- **All the page text:** `src/components/AerythmSite.tsx` (one long file, top to bottom in page order)
+- **Pictures:** `public/images/` (use them as `src="/images/your-file.jpg"`)
+- **Page title and link preview:** `src/routes/index.tsx`
+- **Fonts:** `src/routes/__root.tsx` · **extra styles:** bottom of `src/styles.css`
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## How to edit
 
-## Development
+- **In Lovable:** describe the change in the chat (e.g. "replace [n] survey responses with 86"), or use Visual edits to change text directly. Lovable commits to this repo.
+- **On GitHub:** open `src/components/AerythmSite.tsx`, click the pencil icon, edit the text, then "Commit changes". It syncs back into Lovable.
+- **Add a picture:** upload it to `public/images/` (Add file → Upload files), then swap the grey placeholder box for `<img src="/images/your-file.jpg" alt="what it shows" style={{ width: "100%", borderRadius: "20px" }} />`.
+- Only edit text between tags. If you break the code, Lovable shows an error; ask it to fix it or undo the commit.
+- Never force-push or rewrite history: Lovable loses its project history.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Still to fill in
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+Search `AerythmSite.tsx` for `[` to find every placeholder:
+
+- [ ] Survey: number of responses, the % and the main finding
+- [ ] Pilot: doses logged so far, and one thing the pilot showed
+- [ ] Survey results chart (image)
+- [ ] A quote from a pilot user or the teen we interviewed (with permission) and their name or role
+- [ ] Test rig photo
+- [ ] Cap test results, as each test is done
+- [ ] Family plan and clinic/school licence prices
+- [ ] Funding needed for the first 12 months, and the split
+- [ ] Pilot partner (school or clinic)
+- [ ] Innovation video (unlisted YouTube): see the comment in the video section
+- [ ] Team photo
+- [ ] Team email and the website address in the footer
+
+Each grey box with a dashed outline (`class="placeholder"`) is waiting for a photo, chart or the video.
+
+## Rules we keep
+
+- No medical claims. Aerythm doesn't give medical advice or change anyone's dose.
+- The Aerythm Cap is marked "in development" until it's built and tested.
+- First names only. Use quotes, photos and Dr Thong's name only with permission.
+- No pilot users' real names or health data on the site.
+
+## Design
+
+- Colours: cream `#F4F0E7`, ink `#16181D`, grey `#4A4F59`, navy `#1C2950`, orange `#EE5A24`
+- Fonts: Newsreader (headings), Atkinson Hyperlegible Next (body), IBM Plex Mono (labels)
