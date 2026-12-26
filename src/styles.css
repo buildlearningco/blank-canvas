@@ -8,6 +8,9 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource-variable/anybody/standard.css";
+@import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
+@import "./styles/site.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -156,24 +159,3 @@
     color: var(--color-foreground);
   }
 }
-
-
-/* ---- Aerythm site styles ---- */
-/* Aerythm website styles. Colours: white #FFFFFF (background), cream #F4F0E7 (text on dark), ink #16181D, grey #4A4F59, navy #1C2950, orange #EE5A24 */
-html{scroll-behavior:smooth}
-body{margin:0;background:#FFFFFF}
-a{color:#1C2950}
-a:hover{color:#EE5A24}
-
-.serif{font-family:'Newsreader',Georgia,serif;font-weight:400;letter-spacing:-0.01em}
-.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
-/* Grey boxes still waiting for a photo, chart or video. Replace each with an <img> or the video embed. */
-.placeholder{outline:2px dashed rgba(0,0,0,.15);outline-offset:-10px}
-@media (max-width:700px){
-  h1.serif{font-size:56px !important}
-  h2.serif{font-size:36px !important}
-  section{padding-top:64px !important}
-  ol{columns:1 !important}
-}
-/* Phone layout: put the two-column blocks one under the other */
-@media (max-width:700px){ footer ol{columns:1 !important} }

@@ -3,7 +3,7 @@ import { AerythmSite } from "@/components/AerythmSite";
 
 const title = "Aerythm – Know when you took it";
 const description =
-  "Aerythm helps teenagers with asthma, their parents and their doctors know when an inhaler was actually used. A Conrad Challenge 2026–27 entry from Singapore.";
+  "Aerythm keeps the time of each inhaler use. The app and sticker are in use today, and a cap that senses the press is in development. A Conrad Challenge 2026–27 entry from Singapore.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "/images/hero-inhaler-phone.png" },
+      { property: "og:image", content: "/images/share.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),

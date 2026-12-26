@@ -7,37 +7,33 @@ It's a [Lovable](https://lovable.dev/projects/bb54aad9-ff32-4187-b934-819e92af8b
 
 ## Where things are
 
-- **All the page text:** `src/components/AerythmSite.tsx` (one long file, top to bottom in page order)
-- **Pictures:** `public/images/` (use them as `src="/images/your-file.jpg"`)
+- **What changes often:** `src/content/site.ts`. Test results, the plan, sources, and everything still to fill in.
+- **Each section's words:** `src/components/site/`, one file per section (`Hero.tsx`, `Problem.tsx`, `Press.tsx` ...). `src/components/AerythmSite.tsx` sets the order.
+- **Colours, type and layout:** `src/styles/site.css`
+- **3D model:** `public/models/aerythm-cap-b4.glb`, converted from the Rev B4 STL files. `src/lib/cap-scene.ts` draws it; `src/lib/cap-model.ts` holds the press rules, copied from the cap code.
+- **App recordings:** `public/media/` · **pictures:** `public/images/`
 - **Page title and link preview:** `src/routes/index.tsx`
-- **Fonts:** `src/routes/__root.tsx` · **extra styles:** bottom of `src/styles.css`
 
 ## How to edit
 
-- **In Lovable:** describe the change in the chat (e.g. "replace [n] survey responses with 86"), or use Visual edits to change text directly. Lovable commits to this repo.
-- **On GitHub:** open `src/components/AerythmSite.tsx`, click the pencil icon, edit the text, then "Commit changes". It syncs back into Lovable.
-- **Add a picture:** upload it to `public/images/` (Add file → Upload files), then swap the grey placeholder box for `<img src="/images/your-file.jpg" alt="what it shows" style={{ width: "100%", borderRadius: "20px" }} />`.
-- Only edit text between tags. If you break the code, Lovable shows an error; ask it to fix it or undo the commit.
+- **In Lovable:** describe the change in the chat (e.g. "set surveyResponses to 86"). Lovable commits to this repo.
+- **On GitHub:** open the file, click the pencil icon, edit, then "Commit changes". It syncs back into Lovable.
+- Only edit text between tags or inside quotes. If you break the code, Lovable shows an error; ask it to fix it or undo the commit.
 - Never force-push or rewrite history: Lovable loses its project history.
 
 ## Still to fill in
 
-Search `AerythmSite.tsx` for `[` to find every placeholder:
+These are `null` in `src/content/site.ts`. The page hides each one until you give it a value, so visitors never see an empty box.
 
-- [ ] Survey: number of responses, the % and the main finding
-- [ ] Pilot: doses logged so far, and one thing the pilot showed
-- [ ] Survey results chart (image)
-- [ ] A quote from a pilot user or the teen we interviewed (with permission) and their name or role
-- [ ] Test rig photo
-- [ ] Cap test results, as each test is done
-- [ ] Family plan and clinic/school licence prices
-- [ ] Funding needed for the first 12 months, and the split
-- [ ] Pilot partner (school or clinic)
-- [ ] Innovation video (unlisted YouTube): see the comment in the video section
-- [ ] Team photo
-- [ ] Team email and the website address in the footer
+- [ ] `surveyResponses` and `surveyFinding`
+- [ ] `pilotDosesLogged` and `pilotFinding`
+- [ ] `quote`, with permission
+- [ ] `capPhoto`: the printed cap or the test rig
+- [ ] `teamPhoto`
+- [ ] `videoEmbedUrl`: the innovation video
+- [ ] `contactEmail`
 
-Each grey box with a dashed outline (`class="placeholder"`) is waiting for a photo, chart or the video.
+Also update `capTests` in the same file as each test is done. Include the ones that fail.
 
 ## Rules we keep
 
@@ -46,7 +42,12 @@ Each grey box with a dashed outline (`class="placeholder"`) is waiting for a pho
 - First names only. Use quotes, photos and Dr Thong's name only with permission.
 - No pilot users' real names or health data on the site.
 
+- Real app recordings use a test profile, and the page says so.
+- Simulations are labelled as simulations.
+
 ## Design
 
-- Colours: white `#FFFFFF` (background), cream `#F4F0E7` (text on dark), ink `#16181D`, grey `#4A4F59`, navy `#1C2950`, orange `#EE5A24`
-- Fonts: Newsreader (headings), Atkinson Hyperlegible Next (body), IBM Plex Mono (labels)
+- Orange `#FF7B2E` is the inhaler people already have. Violet `#6D3FD1` is what Aerythm adds. The 3D model uses the same rule.
+- Peach `#FFE3D0`, lilac `#ECE6FB`, ink `#1C1230`, app black `#0B0D10`, white
+- Fonts: Anybody (headings) and Atkinson Hyperlegible Next (text), installed from npm
+- A full dot means "in use", a half dot "in development", a ring "planned"
