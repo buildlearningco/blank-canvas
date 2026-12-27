@@ -66,16 +66,16 @@ export type Pose = {
 type Finish = { color: string; roughness: number; metalness?: number; clearcoat?: number };
 
 const FINISH: Record<PartName, Finish> = {
-  actuator: { color: "#f4640f", roughness: 0.42, clearcoat: 0.25 },
-  cover: { color: "#ffbd8c", roughness: 0.48, clearcoat: 0.15 },
+  actuator: { color: "#ec7d45", roughness: 0.42, clearcoat: 0.25 },
+  cover: { color: "#fbd9c4", roughness: 0.48, clearcoat: 0.15 },
   canister: { color: "#d9dbe2", roughness: 0.28, metalness: 0.92 },
-  body: { color: "#6431cf", roughness: 0.46, clearcoat: 0.2 },
-  lid: { color: "#c3aefc", roughness: 0.42, clearcoat: 0.25 },
-  tray: { color: "#b9a2f5", roughness: 0.6 },
+  body: { color: "#55419a", roughness: 0.46, clearcoat: 0.2 },
+  lid: { color: "#cfc5ee", roughness: 0.42, clearcoat: 0.25 },
+  tray: { color: "#b5a7e2", roughness: 0.6 },
   controller: { color: "#1b1826", roughness: 0.5 },
   battery: { color: "#4d5670", roughness: 0.35, metalness: 0.45 },
-  sensor: { color: "#c62f36", roughness: 0.5 },
-  post: { color: "#4b22a6", roughness: 0.5, clearcoat: 0.15 },
+  sensor: { color: "#b8434e", roughness: 0.5 },
+  post: { color: "#3f2e7c", roughness: 0.5, clearcoat: 0.15 },
   magnet: { color: "#e8eaf0", roughness: 0.18, metalness: 1 },
   tape: { color: "#2a2338", roughness: 0.9 },
   screws: { color: "#2a2338", roughness: 0.35, metalness: 0.7 },
@@ -106,7 +106,7 @@ const PRESSED: readonly PartName[] = [
   "screws",
 ];
 const SHELL: readonly PartName[] = ["body", "lid"];
-const FADED = new Color("#e3daf8");
+const FADED = new Color("#e6e1f3");
 const FLOOR_Y = -75.2;
 const FLOOR_SHADOW = 0.2;
 
@@ -176,7 +176,7 @@ export class CapScene {
     this.scene.environmentIntensity = 0.62;
     pmrem.dispose();
 
-    this.scene.add(new HemisphereLight("#fff6ee", "#d9b7a0", 0.7));
+    this.scene.add(new HemisphereLight("#fff8f4", "#cdbfd6", 0.7));
     this.scene.add(this.camera, this.model);
 
     // The key light travels with the camera, so the model is lit the same way from every side.

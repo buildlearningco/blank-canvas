@@ -8,8 +8,7 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
-@import "@fontsource-variable/anybody/standard.css";
-@import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
+@import "@fontsource-variable/instrument-sans/wght.css";
 @import "./styles/site.css";
 
 @custom-variant dark (&:is(.dark *));

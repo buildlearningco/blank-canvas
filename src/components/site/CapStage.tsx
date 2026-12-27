@@ -48,7 +48,7 @@ const NARROW: Record<"hero" | "press" | "apart", Partial<Pose>> = {
 /** Height of the assembled model as seen in the opening view, with a little air around it. */
 const HERO_TALL_MM = 124;
 
-const GROUND = { hero: "#ff7b2e", press: "#ffe3d0", apart: "#ece6fb" };
+const GROUND = { hero: "#d9d2ee", press: "#fcefe6", apart: "#f1eef9" };
 
 const clamp = (n: number) => Math.min(1, Math.max(0, n));
 
@@ -231,7 +231,7 @@ export function CapStage({ children }: { children: ReactNode }) {
             <canvas
               ref={canvas}
               role="img"
-              aria-label="3D model of the violet Aerythm Cap on an orange dummy inhaler"
+              aria-label="3D model of the violet Aerythm Cap on an apricot dummy inhaler"
             />
           </div>
         </div>

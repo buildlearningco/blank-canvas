@@ -47,7 +47,7 @@ Also update `capTests` in the same file as each test is done. Include the ones t
 
 ## Design
 
-- Orange `#FF7B2E` is the inhaler people already have. Violet `#6D3FD1` is what Aerythm adds. The 3D model uses the same rule.
-- Peach `#FFE3D0`, lilac `#ECE6FB`, ink `#1C1230`, app black `#0B0D10`, white
-- Fonts: Anybody (headings) and Atkinson Hyperlegible Next (text), installed from npm
+- Apricot `#EE8450` is the inhaler people already have. Violet `#55419A` is what Aerythm adds. The 3D model uses the same rule.
+- Grounds: haze `#D9D2EE`, lilac `#F1EEF9`, peach `#FCEFE6`, night `#1D1533`, white. Text: ink `#241A3A`
+- Font: Instrument Sans, installed from npm. Colours are at the top of `src/styles/site.css`; the canvas colours are in `CapStage.tsx` and `cap-scene.ts`
 - A full dot means "in use", a half dot "in development", a ring "planned"

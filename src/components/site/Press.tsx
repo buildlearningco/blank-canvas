@@ -29,7 +29,7 @@ function drawTrace(canvas: HTMLCanvasElement, points: [number, number][], now: n
   g.clearRect(0, 0, width, height);
 
   const y = (reading: number) => height - 8 - reading * (height - 20);
-  g.strokeStyle = "rgba(28,18,48,.55)";
+  g.strokeStyle = "rgba(36,26,58,.55)";
   g.setLineDash([5, 5]);
   g.beginPath();
   g.moveTo(0, y(PRESS_ON));
@@ -37,7 +37,7 @@ function drawTrace(canvas: HTMLCanvasElement, points: [number, number][], now: n
   g.stroke();
   g.setLineDash([]);
 
-  g.strokeStyle = "#6431cf";
+  g.strokeStyle = "#55419a";
   g.lineWidth = 3;
   g.lineJoin = "round";
   g.beginPath();

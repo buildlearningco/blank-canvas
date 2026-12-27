@@ -1,22 +1,23 @@
 /*
  * The Aerythm website.
  *
- * Colour rule: orange is the inhaler people already have, violet is what Aerythm adds.
+ * Colour rule: apricot is the inhaler people already have, violet is what Aerythm adds.
  * The same two colours are on the 3D model, so please don't use them for anything else.
  */
 :root {
-  --orange: #ff7b2e;
-  --violet: #6d3fd1;
-  --violet-deep: #4b22a6;
-  --peach: #ffe3d0;
-  --lilac: #ece6fb;
-  --ink: #1c1230;
-  --ink-soft: #51465f;
-  --black: #0b0d10;
+  --apricot: #ee8450;
+  --violet: #55419a;
+  --violet-deep: #3f2e7c;
+  --haze: #d9d2ee;
+  --peach: #fcefe6;
+  --lilac: #f1eef9;
+  --ink: #241a3a;
+  --ink-soft: #5a4f6e;
+  --night: #1d1533;
   --white: #ffffff;
-  --rule: rgb(28 18 48 / 0.18);
-  --display: "Anybody Variable", "Arial Narrow", sans-serif;
-  --text: "Atkinson Hyperlegible Next Variable", "Atkinson Hyperlegible", Verdana, sans-serif;
+  --rule: rgb(36 26 58 / 0.18);
+  --display: "Instrument Sans Variable", "Instrument Sans", system-ui, sans-serif;
+  --text: "Instrument Sans Variable", "Instrument Sans", system-ui, sans-serif;
   --gutter: max(clamp(1.25rem, 5vw, 5rem), calc((100vw - 90rem) / 2));
   --band: clamp(5rem, 11vw, 9.5rem);
   --header: 4rem;
@@ -38,25 +39,24 @@ html {
   :where(h1, h2, h3) {
     margin: 0;
     font-family: var(--display);
-    font-stretch: 88%;
-    font-weight: 640;
+    font-weight: 600;
     text-wrap: balance;
   }
   :where(h1) {
-    font-size: clamp(3.25rem, 8.6vw, 8.25rem);
-    line-height: 0.92;
-    letter-spacing: -0.025em;
+    font-size: clamp(2.9rem, 6.9vw, 6.75rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
   }
   :where(h2) {
     max-width: 17ch;
-    font-size: clamp(2.25rem, 5vw, 4.5rem);
-    line-height: 1;
-    letter-spacing: -0.02em;
+    font-size: clamp(2.05rem, 4.3vw, 3.9rem);
+    line-height: 1.06;
+    letter-spacing: -0.025em;
   }
   :where(h3) {
     font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem);
     line-height: 1.15;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.02em;
   }
   :where(p) {
     max-width: 62ch;
@@ -212,8 +212,7 @@ html {
     display: flex;
     align-items: center;
     gap: 0.7rem;
-    font: 640 1.45rem / 1 var(--display);
-    font-stretch: 88%;
+    font: 600 1.45rem / 1 var(--display);
     text-decoration: none;
   }
   nav {
@@ -254,7 +253,7 @@ html {
   top: var(--header);
   height: var(--view);
   overflow: hidden;
-  background: var(--orange);
+  background: var(--haze);
   transition: background-color 500ms;
   canvas {
     display: block;
@@ -368,14 +367,14 @@ html {
   margin-block: 1.75rem 1.5rem;
   i {
     aspect-ratio: 1;
-    border: 2px solid rgb(28 18 48 / 0.4);
+    border: 2px solid rgb(36 26 58 / 0.4);
     border-radius: 50%;
     transition:
       background-color 220ms,
       border-color 220ms;
     &[data-on="true"] {
-      border-color: var(--orange);
-      background: var(--orange);
+      border-color: var(--apricot);
+      background: var(--apricot);
     }
   }
 }
@@ -387,9 +386,8 @@ html {
   margin-bottom: 0.75rem;
   line-height: 1.35;
   strong {
-    font: 640 clamp(3.25rem, 6vw, 5rem) / 1 var(--display);
-    font-stretch: 88%;
-    font-variant-numeric: tabular-nums;
+    font: 600 clamp(3.25rem, 6vw, 5rem) / 1 var(--display);
+    letter-spacing: -0.03em;
   }
 }
 
@@ -408,7 +406,7 @@ html {
   max-width: 24rem;
   h2 {
     margin-bottom: 1.25rem;
-    font-size: clamp(2.25rem, 3.3vw, 3.25rem);
+    font-size: clamp(2.05rem, 2.9vw, 2.75rem);
     white-space: nowrap;
     @media (max-width: 899px) {
       white-space: normal;
@@ -522,7 +520,7 @@ html {
   width: min(27rem, 40vw);
   h2 {
     margin-bottom: 1.5rem;
-    font-size: clamp(2.25rem, 4vw, 3.75rem);
+    font-size: clamp(2.05rem, 3.6vw, 3.25rem);
   }
 }
 .inside-copy,
@@ -539,8 +537,7 @@ html {
     text-align: left;
   }
   li[data-active="true"] button {
-    font: 640 1.5rem / 1.2 var(--display);
-    font-stretch: 88%;
+    font: 600 1.5rem / 1.2 var(--display);
   }
   li p {
     padding-bottom: 1rem;
@@ -634,11 +631,11 @@ html {
 /* App: the page takes on the app's own dark screen */
 .app {
   padding-block: var(--band);
-  background: var(--black);
+  background: var(--night);
   color: var(--white);
   .note,
   figcaption {
-    color: #b9bdc6;
+    color: #bdb5d1;
   }
   :focus-visible {
     outline-color: var(--white);
@@ -660,7 +657,7 @@ html {
   }
   small {
     display: block;
-    color: #b9bdc6;
+    color: #bdb5d1;
     font: 400 1rem / 1.4 var(--text);
   }
 }
@@ -674,9 +671,9 @@ html {
 }
 .phone-body {
   overflow: hidden;
-  border: 8px solid #2b2e36;
+  border: 8px solid #3d3358;
   border-radius: 2.6rem;
-  background: var(--black);
+  background: var(--night);
   aspect-ratio: 540 / 1170;
   img,
   video {
@@ -698,13 +695,13 @@ html {
 }
 .sticker-inhaler {
   fill: none;
-  stroke: var(--orange);
+  stroke: var(--apricot);
   stroke-width: 0.6;
   stroke-linecap: round;
 }
 .sticker-waves {
   fill: none;
-  stroke: #b79cff;
+  stroke: #b3a2ec;
   stroke-width: 1.4;
   stroke-linecap: round;
 }
@@ -729,9 +726,8 @@ html {
   line-height: 1.35;
   strong {
     min-width: 2.1ch;
-    font: 640 clamp(4rem, 9vw, 7.5rem) / 1 var(--display);
-    font-stretch: 88%;
-    font-variant-numeric: tabular-nums;
+    font: 600 clamp(4rem, 9vw, 7.5rem) / 1 var(--display);
+    letter-spacing: -0.03em;
   }
 }
 .psi-chart {
@@ -752,12 +748,12 @@ html {
   i {
     flex: 1;
     border-radius: 4px 4px 0 0;
-    background: #a9a2b3;
+    background: #b9b0c9;
     &[data-band="Unhealthy"] {
-      background: #8a4b2d;
+      background: #c4673a;
     }
     &[data-band="Very unhealthy"] {
-      background: #4a1f12;
+      background: #74341a;
     }
     &[data-on="true"] {
       outline: 3px solid var(--ink);
@@ -811,8 +807,7 @@ html {
     border-radius: 0 6px 6px 0;
     background: var(--ink);
     color: var(--white);
-    font: 640 1.75rem / 1.2 var(--display);
-    font-stretch: 88%;
+    font: 600 1.75rem / 1.2 var(--display);
   }
 }
 .table-scroll {
@@ -825,8 +820,7 @@ html {
   text-align: left;
   caption {
     margin-bottom: 1rem;
-    font: 640 clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem) / 1.2 var(--display);
-    font-stretch: 88%;
+    font: 600 clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem) / 1.2 var(--display);
     text-align: left;
   }
   th,
@@ -887,7 +881,7 @@ html {
     stroke-linejoin: round;
   }
   .plate-inhaler {
-    stroke: #d9560c;
+    stroke: #c65f2a;
   }
   .plate-cap {
     stroke: var(--violet);
@@ -987,8 +981,7 @@ html {
   max-width: none;
   strong {
     display: block;
-    font: 640 clamp(3.4rem, 12.5vw, 12.5rem) / 0.9 var(--display);
-    font-stretch: 88%;
+    font: 600 clamp(3.4rem, 11vw, 11rem) / 0.9 var(--display);
     letter-spacing: -0.03em;
   }
   span {
@@ -1058,7 +1051,7 @@ html {
 /* Team */
 .team {
   padding-block: var(--band);
-  background: var(--orange);
+  background: var(--haze);
   h2 {
     max-width: 22ch;
   }
@@ -1128,8 +1121,7 @@ html {
   align-items: center;
   gap: 1.25rem;
   p {
-    font: 640 clamp(1.5rem, 3vw, 2.5rem) / 1.1 var(--display);
-    font-stretch: 88%;
+    font: 600 clamp(1.5rem, 3vw, 2.5rem) / 1.1 var(--display);
   }
 }
 
@@ -1190,7 +1182,7 @@ html {
       inset: calc(var(--view) * 0.5 - 1.25rem) 0 0;
       z-index: 1;
       /* Not quite solid, for the same reason as .problem. */
-      background: rgb(255 227 208 / 0.995);
+      background: rgb(252 239 230 / 0.995);
       content: "";
     }
     > .gap {
