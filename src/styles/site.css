@@ -1068,7 +1068,7 @@ html {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 2rem clamp(2rem, 5vw, 5rem);
-  margin-block: clamp(3rem, 7vw, 6rem) 2.5rem;
+  margin-block: clamp(3rem, 7vw, 6rem) 0;
   h3 {
     font-size: clamp(2.5rem, 6.4vw, 6rem);
     line-height: 1;
@@ -1077,6 +1077,9 @@ html {
     max-width: 30ch;
     margin-top: 0.75rem;
   }
+}
+.team-contact {
+  margin-top: 2.5rem;
 }
 .video {
   width: 100%;

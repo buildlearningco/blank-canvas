@@ -16,27 +16,30 @@ export function Team() {
         <ul className="people">
           <li>
             <h3>Ming</h3>
-            <p>Software, product and business. Built the Aerythm app.</p>
+            <p>
+              Team member
+              <br />
+              UWCSEA East, Singapore
+            </p>
           </li>
           <li>
             <h3>Stanley</h3>
-            <p>Hardware, testing and research. Building the cap, and ran the surveys and pilot.</p>
+            <p>
+              Team member
+              <br />
+              UWCSEA East, Singapore
+            </p>
           </li>
           <li>
             <h3>Ash</h3>
-            <p>Mentor. Works in learning design and technology.</p>
+            <p>Mentor</p>
           </li>
         </ul>
-        <p className="team-foot">
-          Ming and Stanley are 16 and study at UWCSEA East in Singapore. Aerythm is their entry to
-          the Conrad Challenge 2026–27, in Health and Nutrition.
-          {contactEmail && (
-            <>
-              {" "}
-              <a href={`mailto:${contactEmail}`}>Email the team</a>
-            </>
-          )}
-        </p>
+        {contactEmail && (
+          <p className="team-contact">
+            <a href={`mailto:${contactEmail}`}>Email the team</a>
+          </p>
+        )}
         {videoEmbedUrl && (
           <iframe
             className="video"
